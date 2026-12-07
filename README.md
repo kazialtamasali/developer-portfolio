@@ -2,6 +2,8 @@
 
 A minimal dark personal developer portfolio built with React, Vite, Tailwind CSS, and Motion to present my background, technical skills, projects, and contact links.
 
+**Live Portfolio:** https://kazialtamasali.vercel.app/
+
 ## Project Overview
 
 This portfolio uses a clean **Minimal Dark** aesthetic (`#090909` background, `#141414` card surfaces, `#C5F467` lime green accent, `#FFFFFF` / `#A1A1AA` typography, and `#262626` borders) with centralized content management in `src/data/portfolio.js`.
@@ -13,6 +15,7 @@ This portfolio uses a clean **Minimal Dark** aesthetic (`#090909` background, `#
 - **Tailwind CSS v4** (`tailwindcss`, `@tailwindcss/vite`) — Utility-first styling and `@theme` design tokens
 - **Motion** (`motion/react`) — Lightweight entrance, scroll-reveal, and micro-interaction animations with `prefers-reduced-motion` support
 - **Lucide React** (`lucide-react`) — Clean stroke-based UI icons
+- **Vercel** — Production hosting at [https://kazialtamasali.vercel.app/](https://kazialtamasali.vercel.app/)
 
 ## Features
 
@@ -60,6 +63,12 @@ Preview the production build locally:
 ```bash
 npm run preview
 ```
+
+## Deployment
+
+Deployed on **Vercel** (`Vite` preset, build command `npm run build`, output directory `dist`) from the `main` branch at:
+
+https://kazialtamasali.vercel.app/
 
 ## Customization
 
